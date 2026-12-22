@@ -1,6 +1,6 @@
 cask "agent-curtain" do
-  version "0.4.0"
-  sha256 "13769b276f526f6df69629cc31ab420c36f472f9bc7731b46d782dd8ef2eb084"
+  version "0.4.1"
+  sha256 "e3997349d2de3cd9a9d2678eeb671fc24273436ac1ce651d8fd386b38c3942fa"
 
   url "https://github.com/Devilsparta/AgentCurtain/releases/download/v#{version}/AgentCurtain-v#{version}-macos-arm64.dmg"
   name "AgentCurtain"
