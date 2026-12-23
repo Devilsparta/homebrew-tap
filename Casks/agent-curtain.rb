@@ -1,6 +1,6 @@
 cask "agent-curtain" do
-  version "0.4.1"
-  sha256 "e3997349d2de3cd9a9d2678eeb671fc24273436ac1ce651d8fd386b38c3942fa"
+  version "0.4.2"
+  sha256 "4daa9f18d6cfeba0d835669bf66352e10bf2b64a0acadfc7a1cc7328787b09ab"
 
   url "https://github.com/Devilsparta/AgentCurtain/releases/download/v#{version}/AgentCurtain-v#{version}-macos-arm64.dmg"
   name "AgentCurtain"
@@ -32,7 +32,9 @@ cask "agent-curtain" do
     If macOS blocks the first launch, verify the source before choosing
     Open Anyway in System Settings > Privacy & Security.
 
-    The curtain provides visual privacy only. Your Mac remains unlocked.
-    Press ⌃⌘Q (Control-Command-Q) to lock macOS before stepping away.
+    While the full curtain is active, visual snooping, stray input, ⌘Tab and
+    ⌥⌘Esc are blocked, and local exit requests native macOS lock first.
+    The macOS session stays unlocked for AX/CDP/CLI agents; press ⌃⌘Q
+    (Control-Command-Q) anytime to lock macOS directly.
   EOS
 end
