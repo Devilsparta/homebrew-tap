@@ -1,8 +1,8 @@
 cask "agent-curtain" do
-  version "0.4.2"
-  sha256 "4daa9f18d6cfeba0d835669bf66352e10bf2b64a0acadfc7a1cc7328787b09ab"
+  version "0.5.0"
+  sha256 "9f88c329790f21de36f10f4e9027117d0126385cfd984c77c0c1e6ab23e1483b"
 
-  url "https://github.com/Devilsparta/AgentCurtain/releases/download/v#{version}/AgentCurtain-v#{version}-macos-arm64.dmg"
+  url "https://github.com/Devilsparta/AgentCurtain/releases/download/v#{version}/AgentCurtain-#{version}-macos-arm64.dmg"
   name "AgentCurtain"
   desc "3D privacy curtain for AI desktop automation"
   homepage "https://github.com/Devilsparta/AgentCurtain"
@@ -28,9 +28,13 @@ cask "agent-curtain" do
   ]
 
   caveats <<~EOS
-    AgentCurtain is ad-hoc signed and has not been notarized by Apple.
+    AgentCurtain is Developer ID signed and has not been notarized by Apple.
     If macOS blocks the first launch, verify the source before choosing
     Open Anyway in System Settings > Privacy & Security.
+
+    Prompt alerts are read-only and redacted by default. Closed-lid protection
+    is off by default. If you install its optional helper, use the menu to
+    uninstall the helper before removing the app.
 
     While the full curtain is active, visual snooping, stray input, ⌘Tab and
     ⌥⌘Esc are blocked, and local exit requests native macOS lock first.
