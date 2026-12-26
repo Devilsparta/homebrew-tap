@@ -1,8 +1,8 @@
 cask "open-scepter" do
-  version "1.5.0"
-  sha256 "52c2190c986a5886ac02702f8306e1f3f971c7109974808e3a4c3c4630367cf8"
+  version "1.6.2"
+  sha256 "a7602b9b9a28a95d75f57faf4f159de6b41eae9c47bed55b13163f8dd9dce6e6"
 
-  url "https://github.com/Devilsparta/OpenScepter/releases/download/v#{version}/OpenScepter-v#{version}-macos-arm64.zip"
+  url "https://github.com/Devilsparta/OpenScepter/releases/download/v#{version}/OpenScepter-v#{version}-macos-arm64.dmg"
   name "OpenScepter"
   desc "Menu bar tool for dictation, editing and switching windows"
   homepage "https://github.com/Devilsparta/OpenScepter"
@@ -25,7 +25,7 @@ cask "open-scepter" do
   ]
 
   caveats <<~EOS
-    OpenScepter is ad-hoc signed and has not been notarized by Apple.
+    OpenScepter is Developer ID signed and has not been notarized by Apple.
     If macOS blocks the first launch, verify the source before choosing
     Open Anyway in System Settings > Privacy & Security.
 
