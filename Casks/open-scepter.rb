@@ -1,6 +1,6 @@
 cask "open-scepter" do
-  version "1.6.2"
-  sha256 "a7602b9b9a28a95d75f57faf4f159de6b41eae9c47bed55b13163f8dd9dce6e6"
+  version "1.6.3"
+  sha256 "dcf164da59ae64dbfc7228d1071425a2fbc939d028a220a230ee349875acbba8"
 
   url "https://github.com/Devilsparta/OpenScepter/releases/download/v#{version}/OpenScepter-v#{version}-macos-arm64.dmg"
   name "OpenScepter"
@@ -25,9 +25,7 @@ cask "open-scepter" do
   ]
 
   caveats <<~EOS
-    OpenScepter is Developer ID signed and has not been notarized by Apple.
-    If macOS blocks the first launch, verify the source before choosing
-    Open Anyway in System Settings > Privacy & Security.
+    OpenScepter is Developer ID signed and notarized by Apple.
 
     Uninstalling with --zap also removes settings, credentials and history.
   EOS
