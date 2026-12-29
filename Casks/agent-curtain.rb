@@ -1,6 +1,6 @@
 cask "agent-curtain" do
-  version "0.5.0"
-  sha256 "9f88c329790f21de36f10f4e9027117d0126385cfd984c77c0c1e6ab23e1483b"
+  version "0.5.1"
+  sha256 "01ee894ae65ac652477f4a8740fe990da06ef12c57fecba3f844d89292a3a730"
 
   url "https://github.com/Devilsparta/AgentCurtain/releases/download/v#{version}/AgentCurtain-#{version}-macos-arm64.dmg"
   name "AgentCurtain"
@@ -28,9 +28,7 @@ cask "agent-curtain" do
   ]
 
   caveats <<~EOS
-    AgentCurtain is Developer ID signed and has not been notarized by Apple.
-    If macOS blocks the first launch, verify the source before choosing
-    Open Anyway in System Settings > Privacy & Security.
+    AgentCurtain is Developer ID signed and notarized by Apple.
 
     Prompt alerts are read-only and redacted by default. Closed-lid protection
     is off by default. If you install its optional helper, use the menu to
