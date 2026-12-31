@@ -1,6 +1,6 @@
 cask "open-scepter" do
-  version "1.6.3"
-  sha256 "dcf164da59ae64dbfc7228d1071425a2fbc939d028a220a230ee349875acbba8"
+  version "1.6.4"
+  sha256 "ab3f08ce186dbffe1d1d390699b2bb1ea6fb6d6aa4cac7af7967e4f95361f06f"
 
   url "https://github.com/Devilsparta/OpenScepter/releases/download/v#{version}/OpenScepter-v#{version}-macos-arm64.dmg"
   name "OpenScepter"
